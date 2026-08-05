@@ -1,0 +1,8 @@
+streamlit
+whisper
+soundfile
+numpy
+python-Levenshtein
+pydub
+cmudict
+nltk
